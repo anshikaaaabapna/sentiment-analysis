@@ -1,0 +1,7 @@
+winner_segment,sentiment_binary,avg_pnl,win_rate,n_trades
+Consistent Winner,Fear,6396.423,0.514,159.959
+Consistent Winner,Greed,2329.928,0.544,71.648
+Consistent Winner,Neutral,2513.295,0.513,108.053
+Other,Fear,4848.027,0.313,90.168
+Other,Greed,4678.291,0.31,78.462
+Other,Neutral,3669.181,0.316,98.279

@@ -1,0 +1,4 @@
+sentiment_binary,Num_Trader_Days,Avg_Daily_PnL,Median_Daily_PnL,Avg_Win_Rate,Avg_Trades_Day,Avg_LS_Ratio
+Fear,790,5185.146,122.737,0.357,105.363,0.522
+Greed,1174,4144.208,265.248,0.363,76.912,0.472
+Neutral,376,3438.619,167.552,0.355,100.229,0.472
